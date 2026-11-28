@@ -17,7 +17,7 @@ Built for roommates, trips and group dinners — anyone tired of the "you owe me
 
 ## Live
 
-- **Web app: https://splitease-wine.vercel.app
+- **Web app:** https://splitease-wine.vercel.app
 - **GitHub:** https://github.com/Aryanch1/SplitEase
 - **Design:** https://www.figma.com/design/4WGmC47UBqTvy6Jwq8KSVM — "SplitEase — Daily App"
 
